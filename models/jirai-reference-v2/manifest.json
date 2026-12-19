@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-15",
+  "files": [
+    {
+      "file": "01-front.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 1390399,
+      "sha256": "c804c6662013acaaea93e16bb0c9d25bceed000945c83750fd91028d57c31792"
+    },
+    {
+      "file": "02-back.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 1657711,
+      "sha256": "9c715611cd81a369efaf2d2eeb750e0a96cea7e19ad224c60bb155e694d9e874"
+    },
+    {
+      "file": "03-left.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 1353788,
+      "sha256": "c5cb53ad13d3dfba63eef7233fba0f4db279eb15cd6b9a616daf7e6c6fafb0eb"
+    },
+    {
+      "file": "04-right.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 1600100,
+      "sha256": "b2cef9dda4c9fc27e1224e48a0f93ba3814a3dede1b4699d36b7bd90ea7941e5"
+    }
+  ]
+}

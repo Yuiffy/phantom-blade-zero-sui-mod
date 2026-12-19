@@ -1,0 +1,467 @@
+{
+  "installed_at": "2026-11-19T04:03:53.800114+08:00",
+  "added": [
+    {
+      "name": "zzzzzzzzzzzzzzzz_Sui_JKSkirtPleats1_19_P.pak",
+      "bytes": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "name": "zzzzzzzzzzzzzzzz_Sui_JKSkirtPleats1_19_P.ucas",
+      "bytes": 6394334,
+      "sha256": "add51a3fe2d21876129188efcd39e65ac47aa5cfcd00b4edf7a90166491da400"
+    },
+    {
+      "name": "zzzzzzzzzzzzzzzz_Sui_JKSkirtPleats1_19_P.utoc",
+      "bytes": 1704,
+      "sha256": "26adbbb7065226ab133d9cbd066b820225ccc4b051b8c776efec2490e02f19fa"
+    }
+  ],
+  "body_payload": "4c4d469a2bfb97f2a51aff8d7934ace15ed60c5499e02e6aa017036a1875efbe",
+  "review": {
+    "measured": {
+      "before": {
+        "skirt_width_cm": 54.89488983154297,
+        "coat_width_cm": 47.62984848022461,
+        "side_lower_edge_cm": 94.18197631835938,
+        "peak_stop_offset_cm": 7.62939453125e-06,
+        "shorts_pixels": {
+          "stop": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            3,
+            0,
+            0
+          ],
+          "bent_stance_proxy": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            3,
+            0,
+            0
+          ],
+          "stride": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            80,
+            1,
+            1
+          ]
+        }
+      },
+      "after": {
+        "skirt_width_cm": 47.2320442199707,
+        "coat_width_cm": 47.62984848022461,
+        "side_lower_edge_cm": 89.38155364990234,
+        "peak_stop_offset_cm": 7.629627361893654e-06,
+        "shorts_pixels": {
+          "stop": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            3,
+            0,
+            0
+          ],
+          "bent_stance_proxy": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            3,
+            0,
+            0
+          ],
+          "stride": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "preview_sha256": "b9d61f90df3cde8e98a7773d5e39ae187464f81a9e5189d8739ecb7fc5a5e0f1"
+  },
+  "offline_motion": {
+    "passed": true,
+    "records": [
+      {
+        "profile": "walk",
+        "hz": 30,
+        "edge_ratio_min": 0.9743086016509975,
+        "edge_ratio_max": 1.0598626622780416,
+        "peak_up95_cm": 5.863465309143066,
+        "cycles": [
+          {
+            "stop": 3,
+            "quiet_up95_cm": 0.001312255859375,
+            "quiet_upmax_cm": 0.00140380859375,
+            "quiet_drift95_cm": 0.002474530367180705,
+            "quiet_speed95_cm_s": 0.007422344604831843,
+            "recovery_seconds": 1.564621925354004e-07,
+            "passed": true
+          },
+          {
+            "stop": 8,
+            "quiet_up95_cm": 0.001297378446906805,
+            "quiet_upmax_cm": 0.00140380859375,
+            "quiet_drift95_cm": 0.0023855583276599646,
+            "quiet_speed95_cm_s": 0.007151907402550043,
+            "recovery_seconds": 4.172325134277344e-07,
+            "passed": true
+          },
+          {
+            "stop": 13,
+            "quiet_up95_cm": 0.0,
+            "quiet_upmax_cm": 0.0,
+            "quiet_drift95_cm": 9.5367431640625e-07,
+            "quiet_speed95_cm_s": 2.861022800004783e-06,
+            "recovery_seconds": 6.780028343200684e-07,
+            "passed": true
+          }
+        ],
+        "first_skirt_tick_cm": 0.00183355831541121,
+        "sim_sha256": "5a780e7eef00ce1bfc1403d244ffe8814d315c61706b217b7aa49d38445c4d4e",
+        "fixed_point_error_cm": 3.148415474099947e-05,
+        "max_distance_excess_cm": 3.148415474099947e-05,
+        "simulated_asset_particle_counts": {
+          "0": 125,
+          "1": 110,
+          "2": 64,
+          "3": 80,
+          "4": 74
+        },
+        "passed": true
+      },
+      {
+        "profile": "walk",
+        "hz": 60,
+        "edge_ratio_min": 0.972089350847698,
+        "edge_ratio_max": 1.046756190501949,
+        "peak_up95_cm": 5.863465309143066,
+        "cycles": [
+          {
+            "stop": 3,
+            "quiet_up95_cm": 0.001312255859375,
+            "quiet_upmax_cm": 0.00140380859375,
+            "quiet_drift95_cm": 0.002474530367180705,
+            "quiet_speed95_cm_s": 0.014844689209663685,
+            "recovery_seconds": 1.564621925354004e-07,
+            "passed": true
+          },
+          {
+            "stop": 8,
+            "quiet_up95_cm": 0.001297378446906805,
+            "quiet_upmax_cm": 0.00140380859375,
+            "quiet_drift95_cm": 0.0023855583276599646,
+            "quiet_speed95_cm_s": 0.014303814805100085,
+            "recovery_seconds": 4.172325134277344e-07,
+            "passed": true
+          },
+          {
+            "stop": 13,
+            "quiet_up95_cm": 0.0,
+            "quiet_upmax_cm": 0.0,
+            "quiet_drift95_cm": 9.5367431640625e-07,
+            "quiet_speed95_cm_s": 5.722045600009566e-06,
+            "recovery_seconds": 6.780028343200684e-07,
+            "passed": true
+          }
+        ],
+        "first_skirt_tick_cm": 0.00183355831541121,
+        "sim_sha256": "64acb28758569f5f18b5a4fb7d4c058d22e414c4e1a2a572add3206d64336b31",
+        "fixed_point_error_cm": 3.2423142622406125e-05,
+        "max_distance_excess_cm": 3.2423142622406125e-05,
+        "simulated_asset_particle_counts": {
+          "0": 125,
+          "1": 110,
+          "2": 64,
+          "3": 80,
+          "4": 74
+        },
+        "passed": true
+      },
+      {
+        "profile": "jog",
+        "hz": 30,
+        "edge_ratio_min": 0.8799767820767525,
+        "edge_ratio_max": 1.2108578528517802,
+        "peak_up95_cm": 13.631760597229004,
+        "cycles": [
+          {
+            "stop": 3,
+            "quiet_up95_cm": 0.0010223388671875,
+            "quiet_upmax_cm": 0.00109100341796875,
+            "quiet_drift95_cm": 0.0019567173440009356,
+            "quiet_speed95_cm_s": 0.0058701517258505365,
+            "recovery_seconds": 1.564621925354004e-07,
+            "passed": true
+          },
+          {
+            "stop": 8,
+            "quiet_up95_cm": 0.0009613037109375,
+            "quiet_upmax_cm": 0.00103759765625,
+            "quiet_drift95_cm": 0.0017857970669865608,
+            "quiet_speed95_cm_s": 0.0053485679211841865,
+            "recovery_seconds": 4.172325134277344e-07,
+            "passed": true
+          },
+          {
+            "stop": 13,
+            "quiet_up95_cm": 0.0,
+            "quiet_upmax_cm": 0.0,
+            "quiet_drift95_cm": 0.0,
+            "quiet_speed95_cm_s": 0.0,
+            "recovery_seconds": 6.780028343200684e-07,
+            "passed": true
+          }
+        ],
+        "first_skirt_tick_cm": 0.00015075597912073135,
+        "sim_sha256": "dd8cf114c1325ced36e9081c4b92a59591cca40853d8e525b035cb6dc0765b34",
+        "fixed_point_error_cm": 3.1473320100215474e-05,
+        "max_distance_excess_cm": 3.1473320100215474e-05,
+        "simulated_asset_particle_counts": {
+          "0": 125,
+          "1": 110,
+          "2": 64,
+          "3": 80,
+          "4": 74
+        },
+        "passed": true
+      },
+      {
+        "profile": "jog",
+        "hz": 60,
+        "edge_ratio_min": 0.8800825908479195,
+        "edge_ratio_max": 1.1623496610276243,
+        "peak_up95_cm": 15.358144760131836,
+        "cycles": [
+          {
+            "stop": 3,
+            "quiet_up95_cm": 0.0010223388671875,
+            "quiet_upmax_cm": 0.00109100341796875,
+            "quiet_drift95_cm": 0.0019567173440009356,
+            "quiet_speed95_cm_s": 0.011740303451701073,
+            "recovery_seconds": 1.564621925354004e-07,
+            "passed": true
+          },
+          {
+            "stop": 8,
+            "quiet_up95_cm": 0.0009613037109375,
+            "quiet_upmax_cm": 0.00103759765625,
+            "quiet_drift95_cm": 0.0017857970669865608,
+            "quiet_speed95_cm_s": 0.010697135842368373,
+            "recovery_seconds": 4.172325134277344e-07,
+            "passed": true
+          },
+          {
+            "stop": 13,
+            "quiet_up95_cm": 0.0,
+            "quiet_upmax_cm": 0.0,
+            "quiet_drift95_cm": 0.0,
+            "quiet_speed95_cm_s": 0.0,
+            "recovery_seconds": 6.780028343200684e-07,
+            "passed": true
+          }
+        ],
+        "first_skirt_tick_cm": 0.00015075597912073135,
+        "sim_sha256": "100ae22e8a54dbf757d18f7a12106f1d2d7ba288431f38e8dc2bf27e2448375c",
+        "fixed_point_error_cm": 3.329572522779311e-05,
+        "max_distance_excess_cm": 3.329572522779311e-05,
+        "simulated_asset_particle_counts": {
+          "0": 125,
+          "1": 110,
+          "2": 64,
+          "3": 80,
+          "4": 74
+        },
+        "passed": true
+      },
+      {
+        "profile": "crouch",
+        "hz": 30,
+        "edge_ratio_min": 0.8382497890487867,
+        "edge_ratio_max": 1.2070102195865335,
+        "peak_up95_cm": 3.9456253051757812,
+        "cycles": [
+          {
+            "stop": 3,
+            "quiet_up95_cm": -0.00615692138671875,
+            "quiet_upmax_cm": -0.00612640380859375,
+            "quiet_drift95_cm": 0.00704120984300971,
+            "quiet_speed95_cm_s": 0.02112362842734606,
+            "recovery_seconds": 1.564621925354004e-07,
+            "passed": true
+          },
+          {
+            "stop": 8,
+            "quiet_up95_cm": 0.00254058837890625,
+            "quiet_upmax_cm": 0.00257110595703125,
+            "quiet_drift95_cm": 0.0025824406184256077,
+            "quiet_speed95_cm_s": 0.007747321451222523,
+            "recovery_seconds": 4.172325134277344e-07,
+            "passed": true
+          },
+          {
+            "stop": 13,
+            "quiet_up95_cm": 0.0,
+            "quiet_upmax_cm": 0.0,
+            "quiet_drift95_cm": 0.0,
+            "quiet_speed95_cm_s": 0.0,
+            "recovery_seconds": 6.780028343200684e-07,
+            "passed": true
+          }
+        ],
+        "first_skirt_tick_cm": 6.007391129969619e-05,
+        "sim_sha256": "efca35af1d12bfea04db1f781c32fe2b4be4636469ba443bbeeebabba4ee6bce",
+        "fixed_point_error_cm": 3.225619827636953e-05,
+        "max_distance_excess_cm": 3.225619827636953e-05,
+        "simulated_asset_particle_counts": {
+          "0": 125,
+          "1": 110,
+          "2": 64,
+          "3": 80,
+          "4": 74
+        },
+        "passed": true
+      },
+      {
+        "profile": "crouch",
+        "hz": 60,
+        "edge_ratio_min": 0.888821830689911,
+        "edge_ratio_max": 1.1710784610646094,
+        "peak_up95_cm": 3.9456253051757812,
+        "cycles": [
+          {
+            "stop": 3,
+            "quiet_up95_cm": 0.0,
+            "quiet_upmax_cm": 0.0,
+            "quiet_drift95_cm": 0.00704120984300971,
+            "quiet_speed95_cm_s": 0.04224725685469212,
+            "recovery_seconds": 1.564621925354004e-07,
+            "passed": true
+          },
+          {
+            "stop": 8,
+            "quiet_up95_cm": 0.00254058837890625,
+            "quiet_upmax_cm": 0.00257110595703125,
+            "quiet_drift95_cm": 0.0025824406184256077,
+            "quiet_speed95_cm_s": 0.015494642902445045,
+            "recovery_seconds": 4.172325134277344e-07,
+            "passed": true
+          },
+          {
+            "stop": 13,
+            "quiet_up95_cm": 0.0,
+            "quiet_upmax_cm": 0.0,
+            "quiet_drift95_cm": 0.0,
+            "quiet_speed95_cm_s": 0.0,
+            "recovery_seconds": 6.780028343200684e-07,
+            "passed": true
+          }
+        ],
+        "first_skirt_tick_cm": 6.007391129969619e-05,
+        "sim_sha256": "efd77ecd58b864a9ee5b76012066308811583ddffaa6b08c3ea133c0b6cb716f",
+        "fixed_point_error_cm": 3.2433659944214225e-05,
+        "max_distance_excess_cm": 3.2433659944214225e-05,
+        "simulated_asset_particle_counts": {
+          "0": 125,
+          "1": 110,
+          "2": 64,
+          "3": 80,
+          "4": 74
+        },
+        "passed": true
+      }
+    ],
+    "basis": "final quantized LBS and cloth mapping on continuous synthetic motion",
+    "game_runtime_tested": false,
+    "document_sha256": "7fa4116b39f629f823b9819cefe518025f8815e3bb077d10d78c63d4de9673f3"
+  },
+  "contacts": [
+    {
+      "file": "crouch-30-surface.npz",
+      "thigh_max": 0,
+      "thigh_sum": 0,
+      "shorts_max": 152,
+      "shorts_sum": 7103,
+      "visible_thigh_max": 0,
+      "visible_thigh_sum": 0,
+      "visible_lining_max": 0,
+      "visible_lining_sum": 0
+    },
+    {
+      "file": "crouch-60-surface.npz",
+      "thigh_max": 0,
+      "thigh_sum": 0,
+      "shorts_max": 159,
+      "shorts_sum": 14183,
+      "visible_thigh_max": 0,
+      "visible_thigh_sum": 0,
+      "visible_lining_max": 0,
+      "visible_lining_sum": 0
+    },
+    {
+      "file": "jog-30-surface.npz",
+      "thigh_max": 0,
+      "thigh_sum": 0,
+      "shorts_max": 154,
+      "shorts_sum": 7322,
+      "visible_thigh_max": 0,
+      "visible_thigh_sum": 0,
+      "visible_lining_max": 0,
+      "visible_lining_sum": 0
+    },
+    {
+      "file": "jog-60-surface.npz",
+      "thigh_max": 0,
+      "thigh_sum": 0,
+      "shorts_max": 154,
+      "shorts_sum": 14399,
+      "visible_thigh_max": 0,
+      "visible_thigh_sum": 0,
+      "visible_lining_max": 0,
+      "visible_lining_sum": 0
+    },
+    {
+      "file": "walk-30-surface.npz",
+      "thigh_max": 0,
+      "thigh_sum": 0,
+      "shorts_max": 152,
+      "shorts_sum": 7442,
+      "visible_thigh_max": 0,
+      "visible_thigh_sum": 0,
+      "visible_lining_max": 0,
+      "visible_lining_sum": 0
+    },
+    {
+      "file": "walk-60-surface.npz",
+      "thigh_max": 0,
+      "thigh_sum": 0,
+      "shorts_max": 154,
+      "shorts_sum": 14735,
+      "visible_thigh_max": 0,
+      "visible_thigh_sum": 0,
+      "visible_lining_max": 0,
+      "visible_lining_sum": 0
+    }
+  ],
+  "game_runtime_tested": false
+}
