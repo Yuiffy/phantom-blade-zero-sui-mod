@@ -1,0 +1,23 @@
+{
+  "archive": "Sui_TripleOutfit_WithVoice_PBZ_v1.2.0-preview.4.zip",
+  "sha256": "75ccddccad97b0c7fb0f019fe242a00472dfd145edd4b1c443cdfe0516a3a7f3",
+  "bytes": 214757812,
+  "verified_mod_files": 48,
+  "game_bones": 264,
+  "game_build": "26936481",
+  "offline_package_readback": [
+    "/Game/PBZContent/DataTable/UI/DT_PBZAppearanceTable",
+    "/HuaShira/Mods/SuiPBZ/EscapeOnly/Hun_Body_Simple",
+    "/HuaShira/Mods/SuiPBZ/JiraiOnly/Hun_Body_Simple",
+    "/HuaShira/Mods/SuiPBZ/PinkBeret/PinkBeret_GuYou",
+    "/HuaShira/Mods/SuiPBZ/PinkBeret/MI_Rose_Face",
+    "/HuaShira/Mods/SuiPBZ/PinkBeret/MI_Rose_Uniform",
+    "/HuaShira/Mods/SuiPBZ/PinkBeret/MI_Rose_Trim",
+    "/HuaShira/Mods/SuiPBZ/PinkBeret/T_Rose_Face",
+    "/HuaShira/Mods/SuiPBZ/PinkBeret/T_Rose_Uniform",
+    "/HuaShira/Mods/SuiPBZ/PinkBeret/T_Rose_Trim"
+  ],
+  "full_release_stack_runtime_tested": false,
+  "voice_from": "triple-v1.2.0-preview.3",
+  "comparison_video_sha256": "243da8dbce706e3207588c61024212dd604dfc09243fcd37595664bd0654ee2e"
+}

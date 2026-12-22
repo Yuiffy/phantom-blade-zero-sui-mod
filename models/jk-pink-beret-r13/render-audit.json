@@ -1,0 +1,49 @@
+{
+  "sections": [
+    {
+      "name": "Ears",
+      "vertices": 1125,
+      "triangles": 1526,
+      "pos_error_cm": 3.448493246999905e-05,
+      "uv_error": 0.0001220703125,
+      "median_normal_dot": 0.9997741342765454
+    },
+    {
+      "name": "Face",
+      "vertices": 10490,
+      "triangles": 17865,
+      "pos_error_cm": 0.0003941749527505798,
+      "uv_error": 0.000244140625,
+      "median_normal_dot": 1.00011696228212
+    },
+    {
+      "name": "Guide",
+      "vertices": 56,
+      "triangles": 72,
+      "pos_error_cm": 3.456584928181711e-05,
+      "uv_error": 0.00016276041666674068,
+      "median_normal_dot": 1.0
+    },
+    {
+      "name": "Trim",
+      "vertices": 15129,
+      "triangles": 16499,
+      "pos_error_cm": 2.8000598449725745e-05,
+      "uv_error": 0.0,
+      "median_normal_dot": 1.0001167460493632
+    },
+    {
+      "name": "Uniform",
+      "vertices": 41073,
+      "triangles": 49017,
+      "pos_error_cm": 3.606406083168438e-05,
+      "uv_error": 0.000244140625,
+      "median_normal_dot": 1.0000831319557442
+    }
+  ],
+  "vertices": 67873,
+  "triangles": 84979,
+  "maxInfluences": 4,
+  "weightsNormalized": true,
+  "nativeBodyHash": "9a25161b72e49e708e2d3df12a41e9ad391e7b0dc10f8030bb854615eac0f2df"
+}
